@@ -1,0 +1,4 @@
+Static website — no build step or external dependencies.
+Cloudflare dashboard > Workers & Pages > Create application > Pages > Direct Upload (labels may vary). Upload the ZIP or extracted folder. Add alexislopez.ai under the Pages project's Custom domains. Review existing DNS before replacing conflicting records. Later add iseesolutions.ai and configure a permanent redirect from the personal domain if desired.
+For Git-based deployment, commit index.html and style.css to a repository, connect it to a new Pages project, choose no framework and set output directory to the repository root. Direct Upload projects cannot generally be converted to Git integration.
+Before public launch: confirm biography and services, add a real executive portrait, verified contact address and privacy notice if collecting data. No contact form or tracking is included.
