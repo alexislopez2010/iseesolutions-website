@@ -31,3 +31,4 @@ header{max-width:none;padding:16px var(--edge);background:rgba(255,255,255,.96)}
 .site-footer small{color:#94a3b8}
 @media(max-width:760px){.band{flex-wrap:wrap;justify-content:center;gap:8px 20px}.footer-inner{flex-direction:column}}
 .eyebrow{color:#006a8e}
+@media(max-width:760px){:root{--header-h:0px}header{padding:14px 6%;gap:6px 20px}header nav{gap:4px 18px}.hero{padding-top:36px}.art{max-width:260px}.art svg{max-height:260px}}
