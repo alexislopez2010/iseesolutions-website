@@ -33,3 +33,11 @@ header{max-width:none;padding:16px var(--edge);background:rgba(255,255,255,.96)}
 @media(max-width:760px){.band{flex-wrap:wrap;justify-content:center;gap:8px 20px}.footer-inner{flex-direction:column}}
 .eyebrow{color:#006a8e}
 @media(max-width:760px){:root{--header-h:0px}header{padding:14px 6%;gap:6px 20px}header nav{gap:4px 18px}.hero{padding-top:36px}.art{max-width:260px}.art svg{max-height:260px}}
+/* Subpages: restore compact spacing that the fluid section padding overrode */
+.cap-hero{padding-top:clamp(28px,5vh,56px);padding-bottom:clamp(28px,4vh,48px)}
+.cap-hero .crumb{margin-bottom:clamp(20px,3vh,40px)}
+.cap-hero+.bio{padding-top:0}
+.cap-next{padding-top:20px}
+.outcome{padding-top:10px;padding-bottom:10px;margin-top:clamp(40px,6vh,60px)}
+main>.outcome:last-child{margin-bottom:var(--section-y)}
+.stages{padding-top:30px;padding-bottom:30px}
