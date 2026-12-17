@@ -56,3 +56,13 @@ main>.outcome:last-child{margin-bottom:var(--section-y)}
 
 /* Sections parked with the hidden attribute stay out of the page */
 [hidden]{display:none!important}
+
+/* Client scenario sections */
+#challenges{max-width:none;padding-left:var(--edge);padding-right:var(--edge);background:#fff;border-top:1px solid #dce5ed}
+.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:35px}
+.challenge-q{font-size:clamp(19px,1.6vw,23px);font-weight:600;line-height:1.35;color:var(--navy)!important;letter-spacing:-.02em}
+.bridge{font-size:17px;color:var(--navy);max-width:680px;margin-top:-6px}
+.is-this-you{padding-top:20px}
+.is-this-you blockquote{margin:14px 0 22px;font-size:clamp(24px,2.6vw,36px);font-weight:650;line-height:1.2;letter-spacing:-.03em;max-width:900px;color:var(--navy)}
+.lead-out{font-weight:600}
+@media(max-width:900px){.challenge-grid{grid-template-columns:1fr}}
